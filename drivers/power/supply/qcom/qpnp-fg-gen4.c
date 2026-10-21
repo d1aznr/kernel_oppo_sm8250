@@ -23,7 +23,11 @@
 #include "fg-alg.h"
 #ifdef OPLUS_FEATURE_CHG_BASIC
 /* wangjiayuan_wt, BSP.CHG.Basic, 2021/9/2, Add for 21027 */
+#ifdef CONFIG_CHARGER_OPPO
+#include "../../oppo/oplus_gauge.h"
+#else
 #include "../../oplus/oplus_gauge.h"
+#endif
 #include <soc/oplus/system/oplus_project.h>
 #endif
 

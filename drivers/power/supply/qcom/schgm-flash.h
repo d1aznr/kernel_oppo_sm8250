@@ -9,7 +9,11 @@
 #include <linux/bitops.h>
 #ifdef OPLUS_FEATURE_CHG_BASIC
 #if defined(CONFIG_OPLUS_SM8250_CHARGER)
+#ifdef CONFIG_CHARGER_OPPO
+#include "../../oppo/charger_ic/oplus_battery_msm8250.h"
+#else
 #include "../../oplus/charger_ic/oplus_battery_msm8250.h"
+#endif
 #elif defined(CONFIG_OPLUS_SM7250R_CHARGER)
 #include "../../oplus/charger_ic/oplus_battery_msm7250_R.h"
 #endif

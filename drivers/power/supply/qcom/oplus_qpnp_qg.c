@@ -38,11 +38,16 @@
 #include "qg-defs.h"
 #ifdef OPLUS_FEATURE_CHG_BASIC
 #include <linux/rtc.h>
-#include "../../oplus/oplus_gauge.h"
 #include <soc/oppo/device_info.h>
 #include <soc/oppo/oppo_project.h>
 //#include <soc/oppo/boot_mode.h>
+#ifdef CONFIG_CHARGER_OPPO
+#include "../../oppo/oplus_gauge.h"
+#include "../../oppo/oplus_charger.h"
+#else
+#include "../../oplus/oplus_gauge.h"
 #include "../../oplus/oplus_charger.h"
+#endif
 #endif
 
 #ifdef OPLUS_FEATURE_CHG_BASIC
